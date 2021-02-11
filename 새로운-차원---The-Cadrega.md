@@ -12,29 +12,29 @@ The Cadrega에는 새로운 몹이 존재합니다.
 ## Carcano
 ![](https://i.imgur.com/BwnKhqJ.png)
 
-![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x25 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 0.45 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 8 / ![](https://i.imgur.com/rc2ffH3.png) 10
+![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x25 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 0.45 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 8 / ![](https://i.imgur.com/rc2ffH3.png) 7
 
 ## Cognition
 ![](https://i.imgur.com/WXgmxk4.png)
 
-![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x22.5 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 0.3 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 8 / ![](https://i.imgur.com/rc2ffH3.png) 9-15
+![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x22.5 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 0.3 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 8 / ![](https://i.imgur.com/rc2ffH3.png) 7-12
 
 ## Killbot
 ![](https://i.imgur.com/DrGYcic.png)
 
-![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x5 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 0.65 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 20 / ![](https://i.imgur.com/rc2ffH3.png) 100
+![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x5 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 0.65 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 0 / ![](https://i.imgur.com/rc2ffH3.png) 100
 
 ## Zirokabi
 ![](https://i.imgur.com/Zjt0Kbl.png)
 
-![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x15 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 0.45 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 8 / ![](https://i.imgur.com/rc2ffH3.png) 12
+![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x15 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 0.45 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 8 / ![](https://i.imgur.com/rc2ffH3.png) 9
 
 Zirokabi는 자연스폰되지 않습니다. (Cadrega Dungeon의 꼭대기 스포너에서 스폰됨)
 
 ## The Rupture
 ![](https://i.imgur.com/Febm5zl.png)
 
-![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x200 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 1.15 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 10 / ![](https://i.imgur.com/rc2ffH3.png) 13
+![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/06/Heart_%28icon%29.png)x200 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Speed.png/revision/latest/scale-to-width-down/12?cb=20190423121320) 1.15 / ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/07/Armor_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200826083446) 10 / ![](https://i.imgur.com/rc2ffH3.png) 10
 
 The Rupture는 자연적으로 스폰되지 않습니다.
 소환 방법은 아래와 같습니다.
